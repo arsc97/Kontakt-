@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Support;Apple;;;
+FN:Apple Support
+ORG:Apple
+TEL;TYPE=WORK,VOICE:08006645451
+URL:https://support.apple.com/de-de
+END:VCARD
